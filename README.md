@@ -1,6 +1,6 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=280&color=0:020617,30:1e1b4b,65:312e81,100:0f172a&text=JAI%20AKASSH&fontSize=76&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=ENGINEERING%20THE%20FUTURE%20WITH%20AI%20%26%20CODE&descSize=15&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&height=280\&color=0:020617,30:1e1b4b,65:312e81,100:0f172a\&text=JAI%20AKASSH\&fontSize=76\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn\&desc=ENGINEERING%20THE%20FUTURE%20WITH%20AI%20%26%20CODE\&descSize=15\&descAlignY=60)" width="100%"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&height=280&color=0:020617,30:1e1b4b,65:312e81,100:0f172a&text=JAI%20AKASSH&fontSize=76&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=ENGINEERING%20THE%20FUTURE%20WITH%20AI%20%26%20CODE&descSize=15&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&height=280\&color=0:020617,30:1e1b4b,65:312e81,100:0f172a\&text=JAI%20AKASSH\&fontSize=76\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn\&desc=ENGINEERING%20THE%20FUTURE%20WITH%20AI%20%26%20CODE\&descSize=15\&descAlignY=60)" width="100%"/>
 
 \<br/>
 
