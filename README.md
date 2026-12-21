@@ -1,88 +1,242 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=S.B.%20JAI%20AKASSH&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Computer%20Science%20Engineer%20%7C%20AI%20%26%20Automation&descAlignY=60&descAlign=50" width="100%"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&lines=Hackathon+Winner+%F0%9F%8F%86;Builder+of+Real-World+Tools;AWS+Student+Builder+Group+Leader;Obsessed+with+Automation+%26+AI" alt="Typing SVG" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=280&text=JAI%20AKASSH&fontSize=75&color=0:0D1117,50:172554,100:312E81&stroke=6366F1&strokeWidth=1&fontColor=FFFFFF&animation=fadeIn&desc=BUILDING%20INTELLIGENT%20SOLUTIONS&descSize=16&descAlignY=68" width="100%" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=netlify&logoColor=white)](https://jaiport.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaiakassh-s-b-a4aab72ab)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sbjaiakassh05@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/j_a_i_a_k_a_s_s_h_1785/)
+### COMPUTER SCIENCE ENGINEER · AI & FULL-STACK DEVELOPMENT
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Turning+ideas+into+real-world+applications.;Exploring+AI%2C+automation+%26+intelligent+systems.;Building+products+that+solve+actual+problems.;Always+learning.+Always+building." />
+
+<br/>
+
+<a href="https://jaiport.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/jaiakassh-s-b-a4aab72ab"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:sbjaiakassh05@gmail.com"><img src="https://img.shields.io/badge/CONTACT-334155?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=JAIAKASSH&label=PROFILE+VIEWS&color=6366f1&style=flat-square"/>
 
 </div>
 
 ---
 
-## 👤 About
+## `01` — ABOUT ME
 
-Computer Science and Engineering undergraduate building **AI-based applications**, **IoT solutions**, and **full-stack products**. I enjoy turning real-world problems into working software, and I've won recognition at hackathons and international conferences for doing it under pressure.
+I'm **Jai Akassh**, a Computer Science and Engineering undergraduate who enjoys exploring the intersection of technology, creativity, and problem-solving.
 
-📍 Tiruvannamalai, Tamil Nadu, India &nbsp;·&nbsp; 🎓 B.E. Computer Science, SKP Engineering College (2023–2027)
+I build applications, experiment with AI-driven solutions, and explore ways to turn complex ideas into practical products.
 
----
+Currently exploring **AI-powered development, backend engineering, automation, and cloud technologies.**
 
-## 🏆 Achievements
-
-| | Highlight |
-|:--:|:--|
-| 🥇 | **First Prize, ITEF PDCE International Conference 2025**: ₹1,20,000 cash award for an innovative, society-focused project |
-| 🏅 | **Hackathon Winner**: Top placements across multiple hackathons with rapid-build solutions |
-| 📄 | **Paper Presentation Awards**: Recognized at academic and national-level conferences |
-| ☁️ | **AWS Student Builder Group Leader (2025–2026)**: Founding leader for SKP Engineering College |
-| 🚀 | **Startup Initiative**: Applied for a startup venture, covering ideation, pitching, and problem-solving |
+- 🎓 B.E. Computer Science & Engineering — SKP Engineering College (2023–2027)
+- ☁️ Founding AWS Student Builder Group Leader — SKPEC
+- 🏆 International Conference First Prize Winner
+- 🚀 Interested in building scalable products and exploring startup opportunities.
+- 📍 Tiruvannamalai, India
 
 ---
 
-## 💼 Experience
+## `02` — HIGHLIGHTS & RECOGNITION
 
-**Internship, Cybernaut** · *6 Months*
-- 3 months of training in **Java, C++, and Python**
-- 3 months of hands-on work building and implementing real-world projects
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 🥇 International Recognition
+
+**ITEF PDCE International Conference 2025**
+
+First Prize · ₹1,20,000 cash award
+
+</td>
+<td width="50%" valign="top">
+
+### 🏆 Hackathons
+
+Multiple winning placements across hackathons, including first and second prizes.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ AWS Community Leadership
+
+Founding AWS Student Builder Group Leader at SKPEC (2025–2026).
+
+</td>
+<td width="50%" valign="top">
+
+### 📜 Academic Recognition
+
+Awards and recognition for technical presentations and innovative project development.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🔥 Featured Projects
+## `03` — WHAT I'VE BEEN BUILDING
 
-| Project | What it does | Stack |
-|:--|:--|:--|
-| **[VisionAttend](https://github.com/JAIAKASSH/VisionAttend)** | Real-time face recognition attendance with automated reports and WhatsApp alerts | Python, OpenCV |
-| **[TRANSITIQ](https://github.com/JAIAKASSH)** | Intelligent campus transport optimization system | Full stack |
-| **[Smart Traffic Violation Logger](https://github.com/JAIAKASSH)** | Logs traffic violations for analysis and enforcement | AI, Python |
-| **[Advanced Vehicle Event Monitoring](https://github.com/JAIAKASSH)** | Data logger for vehicle event monitoring | IoT, Data logging |
-| **[Secure Scope](https://github.com/JAIAKASSH)** | Intelligent web vulnerability analysis platform | Python, Security |
-| **[Habit Tracker](https://github.com/JAIAKASSH/Habit-Tracker-App-Flask-React-)** | Full-stack habit tracker with streaks, heatmaps, and REST API | Flask, React |
-| **[Movie Recommender](https://github.com/JAIAKASSH/Movie-recomdendations)** | ML-based movie recommendation system | Python, ML |
+### Featured Projects
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 👁️ VisionAttend
+
+Real-time face recognition attendance system with automated reporting and WhatsApp notifications.
+
+**Stack:** Python · OpenCV
+
+<a href="https://github.com/JAIAKASSH/VisionAttend">VIEW PROJECT ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🚍 TRANSITIQ
+
+An intelligent campus transportation optimization concept focused on smarter transport management.
+
+**Stack:** Full Stack Development
+
+<a href="https://github.com/JAIAKASSH">EXPLORE ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ Secure Scope
+
+Web vulnerability analysis platform exploring automated security assessment.
+
+**Stack:** Python · Flask · React
+
+<a href="https://github.com/JAIAKASSH">EXPLORE ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🚗 Advanced Vehicle Event Monitoring
+
+An IoT-based vehicle data logger designed to monitor and record vehicle events.
+
+**Stack:** Arduino · ESP32 · IoT
+
+<a href="https://github.com/JAIAKASSH">EXPLORE ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Habit Tracker
+
+Full-stack habit tracking application with streak monitoring, heatmaps, and REST APIs.
+
+**Stack:** Flask · React
+
+<a href="https://github.com/JAIAKASSH/Habit-Tracker-App-Flask-React-">VIEW PROJECT ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎬 Movie Recommender
+
+A machine-learning-based movie recommendation application.
+
+**Stack:** Python · Machine Learning
+
+<a href="https://github.com/JAIAKASSH/Movie-recomdendations">VIEW PROJECT ↗</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ Skills
+## `04` — TECHNOLOGY & TOOLS
 
 **Languages**
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/>
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c&theme=dark" />
 
 **Frontend & Backend**
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
 
-**AI & Automation**
-<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/> <img src="https://img.shields.io/badge/NLP-4A90E2?style=flat-square"/> <img src="https://img.shields.io/badge/Prompt%20Engineering-8B5CF6?style=flat-square"/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,flask,django,tailwind,vite&theme=dark" />
 
-**Cloud & Tools**
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+**AI, Data & Computer Vision**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark" />
+
+**Cloud & Development Tools**
+
+<img src="https://skillicons.dev/icons?i=aws,git,github,vscode,linux&theme=dark" />
+
+<br/>
+
+<sub>Familiar with AI-assisted development workflows, REST APIs, prompt engineering, NLP fundamentals, and cloud services including AWS EC2, IAM, and S3.</sub>
 
 ---
 
-## 📫 Let's Build Something
+## `05` — PROFESSIONAL EXPERIENCE
+
+### Cybernaut · Technical Internship
+
+**6 Months**
+
+- Completed structured training in C++, Java, and Python.
+- Progressed into practical project development and implementation.
+- Collaborated with a development team and took up team leadership responsibilities.
+- Worked on applications involving backend development, data processing, and AI integration.
+
+---
+
+## `06` — GITHUB ACTIVITY
 
 <div align="center">
 
-I'm open to internships, collaborations, and interesting projects.
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JAIAKASSH&show_icons=true&theme=transparent&hide_border=true&title_color=818CF8&icon_color=818CF8&text_color=C9D1D9&rank_icon=github" />
 
-<a href="mailto:sbjaiakassh05@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-36BCF7?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JAIAKASSH&layout=compact&theme=transparent&hide_border=true&title_color=818CF8&text_color=C9D1D9" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+<br/><br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=JAIAKASSH&theme=transparent&hide_border=true&ring=818CF8&fire=A78BFA&currStreakLabel=818CF8&sideLabels=C9D1D9&dates=888888" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JAIAKASSH&bg_color=0d1117&color=818cf8&line=6366f1&point=a78bfa&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## `07` — LET'S CONNECT
+
+<div align="center">
+
+### Have an idea? Let's make it happen.
+
+Open to internships, collaborations, hackathons, and opportunities to build something meaningful.
+
+<br/>
+
+<a href="https://jaiport.netlify.app/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+
+<a href="mailto:sbjaiakassh05@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-334155?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+<br/><br/>
+
+*"Ideas are easy. Building something that works is the real challenge."*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:172554,100:0D1117&height=120&section=footer" width="100%"/>
 
 </div>
